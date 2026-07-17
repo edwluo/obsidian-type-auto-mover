@@ -1,0 +1,10 @@
+{
+	"id": "type-auto-mover",
+	"name": "Type Auto Mover",
+	"version": "1.0.0",
+	"minAppVersion": "1.0.0",
+	"description": "Automatically move notes to designated folders based on their frontmatter type field",
+	"author": "Edward Luo",
+	"authorUrl": "https://github.com/edwluo",
+	"isDesktopOnly": false
+}
